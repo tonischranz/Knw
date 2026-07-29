@@ -14,10 +14,22 @@ Growing an avocado from a seed involves cleaning the pit, suspending it over wat
 * Transplant: Plant the seed in a pot with drainage holes and rich potting soil, leaving the top half of the seed exposed above the dirt.
 * Provide sunlight: Place the potted plant in a sunny window and water it regularly whenever the top layer of soil feels dry. [7, 9, 10] 
 
-If you'd like, let me know:
 
-* Do you plan to keep the tree indoors in a pot or move it outdoors?
-* Do you need tips on grafting so it produces fruit faster?
+Die Anzucht eines Avocadobaums aus einem Kern erfordert das Reinigen des Kerns, das Aufhängen über Wasser mit Zahnstochern und das Einpflanzen in Erde, sobald er Wurzeln und einen Trieb bildet.
+## Kern vorbereiten und keimen lassen
+
+* Kern reinigen: Kern vorsichtig aus einer reifen Avocado entfernen, Fruchtfleischreste abwaschen und optional die braune Aussenhaut abziehen.
+* Ausrichtung bestimmen: Die leicht spitzere Seite ist oben, die flachere Seite ist unten (hier wachsen später die Wurzeln).
+* Zahnstocher hineinstecken: Drei oder vier Zahnstocher auf mittlerer Höhe rundherum leicht schräg in den Kern stecken.
+* In Wasser hängen: Den Kern so auf ein Glas mit Wasser setzen, dass das untere Drittel bis zur Hälfte im Wasser hängt.
+* Auf Wurzeln warten: Das Glas an einen warmen Ort mit hellem, indirektem Licht stellen und das Wasser alle paar Tage wechseln. Wurzeln und Trieb erscheinen nach 2 bis 8 Wochen.
+
+## Pflanzen und Pflegen des jungen Baums
+
+* Trieb zurückschneiden: Wenn der Trieb etwa 15 bis 30 cm hoch ist, schneiden Sie ihn auf die Hälfte zurück, um ein buschigeres Wachstum zu fördern.
+* In Erde pflanzen: Sobald sich neue Blätter bilden, den Kern in einen Topf mit Abzugslöchern und nährstoffreicher Erde pflanzen. Die obere Hälfte des Kerns muss aus der Erde herausschauen.
+* Sonne und Wasser: Den Topf an ein sonniges Fenster stellen und regelmässig giessen, sobald die oberste Erdschicht trocken ist.
+
 
 
 [1] [https://www.gardenersworld.com](https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-avocados/)
