@@ -1,3 +1,5 @@
+👦🐮🪢
+
 Hier ist die visuelle Schritt-für-Schritt-Anleitung für den Ashley-Stopperknoten.
 In den folgenden Grafiken sehen Sie genau, wie die Brezel-Form gelegt wird, wie das Ende durch die Schlinge taucht und wie sich der Knoten am Ende zu der flachen, dicken Blockier-Fläche zusammenzieht. [1] (https://www.reddit.com/r/knots/comments/1jo5ro2/best_stopper_for_here/)
 
@@ -29,3 +31,4 @@ Warum dieser Knoten noch besser blockiert:
 • Hinweis zum Lösen: Im Gegensatz zum Ashley-Stopper zieht sich der EStar-Knoten unter extremer Last so fest zu, dass er sich kaum mehr öffnen lässt. Er ist ideal, wenn der Stopper dauerhaft halten muss. [1] (https://thebearessentials.com/blogs/knot-tying/how-to-tie-the-estar-stopper-knot), [2] (https://www.animatedknots.com/estar-stopper-knot)
 Soll der Knoten nach dem Einsatz wieder leicht zu öffnen sein, oder suchen Sie eine Lösung, die dauerhaft bombenfest am Seilende bleibt?
 
+ᢨᢣ
