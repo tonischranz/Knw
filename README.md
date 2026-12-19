@@ -1,4 +1,4 @@
 # 📖📚
-- [🥑🌱🌴🌳](AvodacadoTree.md)
+- [🥑🌱🌴🌳](AvocadoTree.md)
 - [🪢🍞](BraidedBread.html)
 - [👦🐮🪢](CalfKnot.md)
