@@ -1,3 +1,6 @@
+🥑🌱🌴🌳
+----------------
+
 Growing an avocado from a seed involves cleaning the pit, suspending it over water with toothpicks, and planting it in soil once it sprouts roots and a stem. [1] 
 ## Preparing and Germinating the Seed
 
